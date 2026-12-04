@@ -1,0 +1,146 @@
+
+.all-tickets-page {
+  width: 100%;
+}
+
+.tickets-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.tickets-heading h1 {
+  margin-top: 12px;
+}
+
+.tickets-heading p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.ticket-count {
+  color: #2563eb;
+  background: #eff6ff;
+  padding: 9px 13px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.tickets-panel {
+  background: white;
+  border: 1px solid #e8ecf2;
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.ticket-filters {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) 170px 170px;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.ticket-filters input,
+.ticket-filters select,
+.ticket-status-select {
+  padding: 11px;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  background: white;
+  color: #475569;
+  font-size: 12px;
+  min-width: 0;
+}
+
+.ticket-filters input:focus,
+.ticket-filters select:focus,
+.ticket-status-select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.ticket-status-select {
+  cursor: pointer;
+}
+
+.empty-tickets {
+  text-align: center;
+  padding: 35px;
+  color: #94a3b8;
+}
+
+@media (max-width: 800px) {
+  .ticket-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .tickets-heading {
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
+
+
+.ticket-link {
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+.ticket-link:hover {
+  text-decoration: underline;
+}
+
+
+/* Priority badges */
+.priority {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.priority.low {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.priority.medium {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.priority.high {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.priority.critical {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+
+
+.delete-ticket-button {
+  background: #fff;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.delete-ticket-button:hover {
+  background: #fef2f2;
+}

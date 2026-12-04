@@ -1,0 +1,289 @@
+
+.ticket-details-page {
+  width: 100%;
+}
+
+.back-button {
+  border: none;
+  background: transparent;
+  color: #475569;
+  font-size: 13px;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+.back-button:hover {
+  color: #2563eb;
+}
+
+.details-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.details-heading h1 {
+  margin-top: 12px;
+}
+
+.details-heading p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.details-heading select {
+  padding: 10px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  background: white;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.details-card {
+  background: white;
+  border: 1px solid #e8ecf2;
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.details-card h2 {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.details-card > p {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 13px;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-row span {
+  color: #64748b;
+}
+
+.detail-row strong {
+  color: #172033;
+  text-align: right;
+}
+
+@media (max-width: 800px) {
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Improve text visibility */
+.details-card h2 {
+  color: #172033;
+}
+
+.details-card p {
+  color: #475569;
+}
+
+.details-heading select {
+  color: #172033;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.details-heading select option {
+  color: #172033;
+  background: white;
+}
+
+
+
+.details-card h2 {
+  color: #172033 !important;
+}
+
+.details-card > p {
+  color: #475569 !important;
+}
+
+.details-heading select {
+  color: #172033 !important;
+  background-color: #ffffff !important;
+}
+
+.details-heading select option {
+  color: #172033 !important;
+  background-color: #ffffff !important;
+}
+
+.detail-row select {
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 7px 10px;
+  background: white;
+  color: #172033;
+  font-size: 12px;
+  cursor: pointer;
+  max-width: 150px;
+}
+
+/* Comments & Activity */
+.activity-section {
+  margin-top: 24px;
+}
+
+.activity-section h2 {
+  margin-bottom: 20px;
+}
+
+.comment-list {
+  margin-bottom: 22px;
+}
+
+.comment-item {
+  padding: 16px;
+  border: 1px solid #e8ecf2;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  background: #fafbfc;
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.comment-header strong {
+  color: #172033;
+  font-size: 13px;
+}
+
+.comment-header span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.comment-item p,
+.no-comments {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.comment-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  padding: 13px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #172033;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.comment-form textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  background-color: #ffffff;
+}
+
+/* Comments & Activity */
+.activity-section {
+  margin-top: 24px;
+}
+
+.activity-section h2 {
+  margin-bottom: 20px;
+}
+
+.comment-list {
+  margin-bottom: 22px;
+}
+
+.comment-item {
+  padding: 16px;
+  border: 1px solid #e8ecf2;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  background: #fafbfc;
+}
+
+.comment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.comment-header strong {
+  color: #172033;
+  font-size: 13px;
+}
+
+.comment-header span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.comment-item p,
+.no-comments {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.comment-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  padding: 13px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  color: #172033;
+}
+
+.comment-form textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}

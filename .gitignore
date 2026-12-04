@@ -1,0 +1,49 @@
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+!backend/.env.*.example
+
+# Dependencies and generated build output
+node_modules/
+dist/
+dist-ssr/
+coverage/
+build/
+backend/generated/
+
+# Local Prisma/IDE assistant artifacts
+backend/.agents/
+backend/.claude/
+backend/.cursor/
+backend/.devin/
+
+# Logs, local databases, exports, and backups
+logs/
+*.log
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.dump
+*.pgdump
+*.backup
+*.bak
+*.sql.gz
+*.sql
+!backend/prisma/migrations/**/*.sql
+
+# Private keys and certificate bundles
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Common local editor metadata
+.DS_Store

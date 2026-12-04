@@ -1,0 +1,83 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum UserRole {
+  Administrator
+  Technician
+  Employee
+}
+
+enum UserStatus {
+  Active
+  Inactive
+}
+
+model User {
+  id               Int        @id @default(autoincrement())
+  name             String
+  email            String     @unique
+  passwordHash     String
+  role             UserRole   @default(Employee)
+  department       String
+  status           UserStatus @default(Active)
+  createdAt        DateTime   @default(now())
+  updatedAt        DateTime   @updatedAt
+  requestedTickets Ticket[]
+}
+
+model Asset {
+  id         Int            @id @default(autoincrement())
+  assetTag   String         @unique
+  name       String
+  type       String
+  assignedTo String?
+  status     String         @default("Available")
+  createdAt  DateTime       @default(now())
+  updatedAt  DateTime       @updatedAt
+  history    AssetHistory[]
+}
+
+model AssetHistory {
+  id          Int      @id @default(autoincrement())
+  assetId     Int
+  action      String
+  details     String
+  performedBy String?
+  createdAt   DateTime @default(now())
+
+  asset Asset @relation(fields: [assetId], references: [id], onDelete: Cascade)
+}
+
+model Ticket {
+  id              Int             @id @default(autoincrement())
+  ticketNumber    String          @unique
+  title           String
+  description     String
+  category        String
+  priority        String          @default("Medium")
+  status          String          @default("Open")
+  requester       String
+  requesterUserId Int?
+  assignedTo      String?
+  createdAt       DateTime        @default(now())
+  updatedAt       DateTime        @updatedAt
+  comments        TicketComment[]
+  requesterUser   User?           @relation(fields: [requesterUserId], references: [id], onDelete: SetNull)
+
+  @@index([requesterUserId])
+}
+
+model TicketComment {
+  id        Int      @id @default(autoincrement())
+  ticketId  Int
+  message   String
+  author    String
+  createdAt DateTime @default(now())
+
+  ticket Ticket @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+}
